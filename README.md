@@ -1,4 +1,4 @@
-### Hi, I'm Mohamed (Behlo) 👋
+### Hi, I'm Mohamed (Bahlu) 👋
 
 Senior Machine Learning Engineer and Data Scientist in Cairo, with 4+ years building production AI for marketplaces and PropTech (currently at **4Sale**, previously at **Nawy**).
 
