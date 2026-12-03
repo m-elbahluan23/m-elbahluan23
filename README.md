@@ -32,6 +32,18 @@
 | [Advanced RAG Pipeline](https://github.com/m-elbahluan23/advanced-rag-pipeline) | Simple vs. production-grade RAG on a 150-question golden set: MRR 0.61 → **0.80**, nDCG 0.63 → **0.79** | LangChain, ChromaDB, LLM-as-judge |
 | [Cybersecurity Analyzer](https://github.com/m-elbahluan23/cybersecurity-analyzer) | AI agent that reviews Python code for vulnerabilities, combining Semgrep via MCP with LLM reasoning | OpenAI Agents SDK, MCP, FastAPI, Next.js |
 
+### Data science projects
+
+| Project | What it is | Techniques |
+|---|---|---|
+| [Airbnb New User Booking](https://github.com/m-elbahluan23/AirBnB-New-User-Booking) | Predicts a new user's first booking destination from demographics and web sessions | EDA, hypothesis testing, classification |
+| [Recommendation Systems](https://github.com/m-elbahluan23/Recommendation-System-Projects) | Book recommender plus nearest-neighbors and weighted hybrid recommenders | Collaborative filtering, KNN, hybrid models |
+| [Bike Share DC](https://github.com/m-elbahluan23/BikeShareDC) | Forecasts hourly bike rental demand from time and weather data | Feature engineering, regression |
+| [Housing Price Prediction](https://github.com/m-elbahluan23/District-s-Median-Housing-Price-Predication) | Predicts median house prices for California districts | Regression, pipelines, model tuning |
+| [Toxic Comments Classifier](https://github.com/m-elbahluan23/Jigsaw-Toxic-Comments-Classifier) | Flags toxic comments across several toxicity types | NLP, multi-label classification |
+| [Spam Filter with PySpark](https://github.com/m-elbahluan23/Spam-filter-using-NaiveBayes-classifier-Pyspark) | SMS spam filter trained on Spark | PySpark, Naive Bayes |
+| [Kaggle Competitions](https://github.com/m-elbahluan23/Kaggle_Competitions-) | Car crash severity, dry beans and Seoul bike rental prediction | Classification, regression |
+
 ### Skills
 
 **AI agents & LLMs:** Multi-agent systems · LangGraph · LangChain · MCP · Tool calling · Context engineering · Guardrails
